@@ -1,0 +1,25 @@
+# **************************************************
+# Quartus Prime Version 24.3.0
+# Process ID 55692
+# Start logging UI actions
+# Wed Nov 5 20:44:07 2025
+# **************************************************
+[Wed Nov  5 20:44:33 2025] Window title: 'Quartus Prime' | QPushButton '&Yes' pressed!
+[Wed Nov  5 20:44:57 2025] [Action triggered] Window title: 'Quartus Prime Pro Edition - C:/Users/11755/Downloads/PAC_CHMU/Intel/hardware_test_design/cxltyp2_ed - cxltyp2_ed [*]' | P&rocessing > 'Compilation Dashboard' was pressed
+[Wed Nov  5 20:45:13 2025] [Action triggered] Window title: 'Quartus Prime Pro Edition - C:/Users/11755/Downloads/PAC_CHMU/Intel/hardware_test_design/cxltyp2_ed - cxltyp2_ed [*]' | &File > 'Programming File Generator...' was pressed
+[Wed Nov  5 20:45:26 2025] Window title: 'Programming File Generator - C:/Users/11755/Downloads/PAC_CHMU/Intel/hardware_test_design/cxltyp2_ed - cxltyp2_ed [*]' | 'm_mode_combo' combo box changed to: 'AVST x8'
+[Wed Nov  5 20:46:35 2025] Window title: 'Programming File Generator - C:/Users/11755/Downloads/PAC_CHMU/Intel/hardware_test_design/cxltyp2_ed - cxltyp2_ed [*]' | QPushButton 'Add Bitstream...' pressed!
+[Wed Nov  5 20:46:41 2025] Window title: 'Add Device' | 'm_device_combo' combo box changed to: 'CFI_2Gb'
+[Wed Nov  5 20:46:41 2025] Window title: 'Add Device' | QPushButton 'OK' pressed!
+[Wed Nov  5 20:46:53 2025] Window title: 'Edit Partition' | 'm_address_mode_combo' combo box changed to: 'Start'
+[Wed Nov  5 20:46:58 2025] Window title: 'Edit Partition' | QPushButton 'OK' pressed!
+[Wed Nov  5 20:46:58 2025] Window title: 'Programming File Generator - C:/Users/11755/Downloads/PAC_CHMU/Intel/hardware_test_design/cxltyp2_ed - cxltyp2_ed [*]' | QPushButton 'Edit...' pressed!
+[Wed Nov  5 20:47:03 2025] Window title: 'Add Partition' | 'm_input_file_combo' combo box changed to: 'Bitstream_1 (cxltyp2_ed.sof)'
+[Wed Nov  5 20:47:04 2025] Window title: 'Add Partition' | 'm_address_mode_combo' combo box changed to: 'Start'
+[Wed Nov  5 20:47:11 2025] Window title: 'Add Partition' | QPushButton 'OK' pressed!
+[Wed Nov  5 20:47:11 2025] Window title: 'Programming File Generator - C:/Users/11755/Downloads/PAC_CHMU/Intel/hardware_test_design/cxltyp2_ed - cxltyp2_ed [*]' | QPushButton 'Add Partition...' pressed!
+[Wed Nov  5 20:48:12 2025] Window title: 'Programming File Generator' | QPushButton 'OK' pressed!
+# **************************************************
+# Wed Nov 5 21:31:40 2025
+# End of logging UI actions
+# **************************************************

@@ -1,0 +1,12 @@
+# **************************************************
+# Quartus Prime Version 24.3.0
+# Process ID 25812
+# Start logging TCL commands
+# Fri Dec 12 09:05:57 2025
+# **************************************************
+project_open "C:/Users/11755/Downloads/PAC_CHMU/Intel/intel_modified_chmu/cxltyp2_ed.qpf" -revision cxltyp2_ed
+project_close
+# **************************************************
+# Fri Dec 12 09:16:56 2025
+# End of logging TCL commands
+# **************************************************

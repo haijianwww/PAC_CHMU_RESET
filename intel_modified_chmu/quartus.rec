@@ -1,0 +1,12 @@
+# **************************************************
+# Quartus Prime Version 24.3.0
+# Process ID 3732
+# Start logging TCL commands
+# Sat Dec 13 07:59:27 2025
+# **************************************************
+project_open "cxltyp2_ed.qpf" -revision cxltyp2_ed
+project_close
+# **************************************************
+# Sat Dec 13 08:15:43 2025
+# End of logging TCL commands
+# **************************************************

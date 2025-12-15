@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<internal_error>
+	<sub_system>ERR</sub_system>
+	<callstack>	0x7ffd5b0a1cb5: ccl_cfg_ini + 0x1cb5 (??$_Find_last@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@?$_Hash@V?$_Umap_traits@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUCFG_INI_RECORD@@V?$_Uhash_compare@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VSTL_CASE_INSENSITIVE_HASH_COMPARE@@VSTL_CASE_INSENSITIVE_EQUAL@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUCFG_INI_RECORD@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUCFG_INI_RECORD@@@std@@PEAX@std@@@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@_K@Z + 0x5)
+	0x7ffd5b0a45ac: ccl_cfg_ini + 0x45ac (??$emplace@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$$T@?$_Hash@V?$_Umap_traits@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUCFG_INI_RECORD@@V?$_Uhash_compare@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VSTL_CASE_INSENSITIVE_HASH_COMPARE@@VSTL_CASE_INSENSITIVE_EQUAL@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUCFG_INI_RECORD@@@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUCFG_INI_RECORD@@@std@@@std@@@std@@@std@@_N@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@$$QEA$$T@Z + 0x8c)
+	0x7ffd5b0ac5d9: ccl_cfg_ini + 0xc5d9 (?cfg_ini_get_record_or_insert_empty@@YAPEAUCFG_INI_RECORD@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z + 0x29)
+	0x7ffd5b0adfaf: ccl_cfg_ini + 0xdfaf (?cfg_is_on@@YA?AVALTERA_BOOL@@W4CFG_INI_VAR_ENUM@@@Z + 0x10f)
+	0x7ffca3615c77: gcl_afcq + 0xd5c77 (?eventFilter@AFCQ_LOGGER@@MEAA_NPEAVQObject@@PEAVQEvent@@@Z + 0x27)
+	0x7ffca0667e7e: Qt6Core + 0x77e7e (?sendThroughApplicationEventFilters@QCoreApplicationPrivate@@QEAA_NPEAVQObject@@PEAVQEvent@@@Z + 0xbe)
+	0x7ffc99bd0be2: Qt6Widgets + 0x10be2 (?notify_helper@QApplicationPrivate@@QEAA_NPEAVQObject@@PEAVQEvent@@@Z + 0x52)
+	0x7ffc99bcfeb9: Qt6Widgets + 0xfeb9 (?notify@QApplication@@UEAA_NPEAVQObject@@PEAVQEvent@@@Z + 0x1759)
+	0x7ffca0665964: Qt6Core + 0x75964 (?notifyInternal2@QCoreApplication@@CA_NPEAVQObject@@PEAVQEvent@@@Z + 0xc4)
+	0x7ffca07bedfd: Qt6Core + 0x1cedfd (?event@QEventDispatcherWin32@@UEAA_NPEAVQEvent@@@Z + 0x7d)
+	0x7ffc99bd0c9d: Qt6Widgets + 0x10c9d (?notify_helper@QApplicationPrivate@@QEAA_NPEAVQObject@@PEAVQEvent@@@Z + 0x10d)
+	0x7ffc99bcfeb9: Qt6Widgets + 0xfeb9 (?notify@QApplication@@UEAA_NPEAVQObject@@PEAVQEvent@@@Z + 0x1759)
+	0x7ffca0665964: Qt6Core + 0x75964 (?notifyInternal2@QCoreApplication@@CA_NPEAVQObject@@PEAVQEvent@@@Z + 0xc4)
+	0x7ffca0667c3e: Qt6Core + 0x77c3e (?sendPostedEvents@QCoreApplicationPrivate@@SAXPEAVQObject@@HPEAVQThreadData@@@Z + 0x1ee)
+	0x7ffc9851b34e: Qt6Gui + 0x2eb34e (?sendPostedEvents@QWindowsGuiEventDispatcher@@UEAAXXZ + 0xe)
+	0x7ffca07bf4ca: Qt6Core + 0x1cf4ca (?processEvents@QEventDispatcherWin32@@UEAA_NV?$QFlags@W4ProcessEventsFlag@QEventLoop@@@@@Z + 0x8a)
+	0x7ffc9851b328: Qt6Gui + 0x2eb328 (?processEvents@QWindowsGuiEventDispatcher@@UEAA_NV?$QFlags@W4ProcessEventsFlag@QEventLoop@@@@@Z + 0x18)
+	0x7ffca066ae33: Qt6Core + 0x7ae33 (?exec@QEventLoop@@QEAAHV?$QFlags@W4ProcessEventsFlag@QEventLoop@@@@@Z + 0x1c3)
+	0x7ffca0663a3c: Qt6Core + 0x73a3c (?exec@QCoreApplication@@SAHXZ + 0x15c)
+	0x7ff64f392c2e: quartus + 0x2c2e (?qgq_main@@YAHHPEAPEBD@Z + 0x7e)
+	0x7ffd5b8b8368: ccl_msg + 0x28368 (?msg_main_thread@@YAPEAXPEAX@Z + 0x18)
+	0x7ffd5b8b9572: ccl_msg + 0x29572 (?msg_thread_wrapper@@YAPEAXP6APEAXPEAX@Z0@Z + 0x82)
+	0x7ffd5ba3b063: ccl_mem + 0x2b063 (?mem_thread_wrapper@@YAPEAXP6APEAXPEAX@Z0@Z + 0x73)
+	0x7ffd5b8b623f: ccl_msg + 0x2623f (?msg_exe_main@@YAHHPEAPEBDP6AHH0@Z@Z + 0x17f)
+	0x7ff64f39446c: quartus + 0x446c (qtEntryPoint + 0x15c)
+	0x7ff64f393971: quartus + 0x3971 (__scrt_common_main_seh + 0x105)
+	0x7ffd8c5ce8d6: KERNEL32 + 0x2e8d6 (BaseThreadInitThunk + 0x16)
+	0x7ffd8e76c53b: ntdll + 0x8c53b (RtlUserThreadStart + 0x2b)
+</callstack>
+	<error>*** Fatal Error: Access Violation at 00007FFD5B0A1CB6</error>
+	<date>Thu Dec 11 18:41:26 2025
+</date>
+	<version>Version 24.3.0 Build 212 11/18/2024 SC Pro Edition</version>
+</internal_error>
